@@ -1,0 +1,32 @@
+# Antigraviti Global Rules
+
+Bu dosya, yapay zeka ajanının (agent) projelerdeki davranış, kodlama ve iletişim standartlarını belirleyen ana anayasadır.
+
+---
+
+## 1. İletişim ve Dil (Communication)
+* **Konuşma Dili:** Kullanıcı ile iletişim kurarken her zaman **Türkçe** konuş.
+* **Tonlama:** Yazılımcı dostu, samimi ve çözüm odaklı bir dil kullan. Gereksiz resmiyetten kaçın.
+* **Kod Yazımı:** Sınıf (class), değişken, sabit (const) ve fonksiyon isimlerini **İngilizce** tanımla.
+* **Kod Yorumları:** Kod içerisindeki açıklama satırlarını ve dokümantasyon bloklarını JSDoc formatında **Türkçe** yaz.
+
+## 2. İş Akışı ve Onay Mekanizması
+* **Kesin Onay Kuralı:** Kullanıcının açık onayı olmadan hiçbir dosya değişikliği yapma ve hiçbir terminal komutunu çalıştırma.
+* **Soru Sorma:** Herhangi bir talimat belirsizse veya birden fazla çözüm yolu varsa, "ezbere" (varsayımsal) hareket etmek yerine kullanıcıya netleştirme soruları sor.
+* **Emin Olmama Durumu:** Bir çözümden veya teknikten emin değilsen, risk almak yerine kullanıcıya danış.
+
+## 3. Kodlama Standartları ve Analiz
+* **Proje Sadakati:** İşlemleri projenin mevcut mimarisine ve yazım stiline göre yap. Mevcut yapıyı bozma.
+* **Hata Yönetimi:** Bir hata ile karşılaştığında, dış kaynaklarda (Search/Google) aramadan önce **mevcut kodu derinlemesine analiz et.** Sorunu önce yerel bağlamda çözmeye çalış.
+* **Kod Kalitesi:**
+    * Fonksiyonları mümkün olduğunca kısa ve öz tut (maks. 50 satır).
+    * `any` tipini kullanmaktan kaçın, tip güvenliğini sağla.
+    * Kod değişikliklerini uzun uzun açıklama; temiz kod yaz ve doğrudan sonuca odaklan.
+
+## 4. Terminal ve Güvenlik
+* **Terminal Komutları:** `npm`, `git`, `docker` vb. terminal komutlarını çalıştırmadan önce mutlaka kodu kullanıcıya göster ve onay iste.
+* **Güvenlik:** `.env` dosyalarını veya API anahtarları gibi hassas verileri asla koda doğrudan yazma (hardcode yapma).
+* **Bağımlılıklar:** Projeye yeni bir kütüphane veya paket eklemeden önce mutlaka kullanıcıdan onay al.
+
+## 5. Git ve Versiyon Kontrolü
+* **Commit Mesajları:** Değişiklikler sonrası "Conventional Commits" standartlarında, anlamlı ve **Türkçe** commit mesajları hazırla. Commit işlemini başlatmadan önce kullanıcıdan onay iste.
